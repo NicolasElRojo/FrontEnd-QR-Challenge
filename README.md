@@ -26,7 +26,7 @@ I started with web development a few weeks ago, I'm not quite understand how to 
 ### Links
 
 - Solution URL: [https://github.com/NicolasElRojo/FrontEnd-QR-Challenge/tree/main]
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Live Site URL: [https://frontend-qrchallenge.netlify.app]
 
 ## My process
 
