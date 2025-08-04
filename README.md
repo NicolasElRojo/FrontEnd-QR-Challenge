@@ -11,9 +11,7 @@ This is a solution to the [QR code component challenge on Frontend Mentor](https
   - [Built with](#built-with)
   - [What I learned](#what-i-learned)
   - [Continued development](#continued-development)
-  - [Useful resources](#useful-resources)
 - [Author](#author)
-- [Acknowledgments](#acknowledgments)
 
 
 ## Overview
@@ -27,7 +25,7 @@ I started with web development a few weeks ago, I'm not quite understand how to 
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
+- Solution URL: [https://github.com/NicolasElRojo/FrontEnd-QR-Challenge/tree/main]
 - Live Site URL: [Add live site URL here](https://your-live-site-url.com)
 
 ## My process
@@ -52,12 +50,3 @@ understand XYZ. I'd recommend it to anyone still learning this concept.
 
 - Website - [Nicolas Rojo](https://github.com/NicolasElRojo)
 - Frontend Mentor - [@NicolasElRojo](https://www.frontendmentor.io/profile/NicolasElRojo)
-
-**Note: Delete this note and add/remove/edit lines above based on what links you'd like to share.**
-
-## Acknowledgments
-
-This is where you can give a hat tip to anyone who helped you out on this project. Perhaps you worked in a team or got some inspiration from someone else's solution. This is the perfect place to give them some credit.
-
-**Note: Delete this note and edit this section's content as necessary. If you completed this challenge by yourself, feel free to delete this section entirely.**
-"# FrontEnd-QR-Challenge" 
